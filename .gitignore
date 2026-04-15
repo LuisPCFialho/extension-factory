@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.used_ideas.json
+.env
+*.log
+config.py
+.cws_tokens.json
+_chrome_profiles/
